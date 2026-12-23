@@ -2,6 +2,19 @@
 
 Model bantu kurasi lapak dan produk Pasaree (skor kelengkapan untuk kurator manusia). Repo ini bagian dari divisi Pasaree (Epic E2 Stabil di Hilir).
 
+## Core bisnis divisi
+
+Pasaree adalah pasar digital tempat pedagang keliling, pedagang pasar tradisional, dan produsen lokal berjualan.
+
+Batas MVP: Prioritas kurasi: produsen lokal dalam radius layanan Lumbung. Semua kelompok penjual memakai kriteria lapak yang sama; belum ada alur khusus pedagang keliling atau kios pasar. Pembelian lewat aplikasi mobile, pengelolaan lapak lewat web.
+
+Alur khusus pedagang keliling dan kios pasar tradisional termasuk core bisnis, tetapi belum dirancang dan belum dijadwalkan.
+
+- Rujukan: [BRD 00 v1.0.1](https://github.com/Coding-Skuy/Pasaree-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md) (draft).
+- Angka, kontrak, dan aturan MVP tetap mengikuti dokumen v1.0.0 di bawah.
+- PRD, FRD, FSD, dan SRS v1.0.0 divisi ini hanya templat. Pakai isi [v1.0.1](https://github.com/Coding-Skuy/Pasaree-TownHall/blob/main/platform/versions/v1.0.1/README.md).
+- Jangan membangun hal di luar batas MVP tanpa tiket yang disetujui.
+
 ## Sumber kebenaran
 
 | Dokumen | Tautan |
